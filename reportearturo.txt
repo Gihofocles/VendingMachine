@@ -1,0 +1,43 @@
+Desarrollado por: Ing. Gutierrez Zamudio Arturo
+3/7/2024
+Instrumentacion Virtual
+Mecatronica
+UPIITA
+
+Runo: 0
+Rdos:0
+Rtres:0
+Rcuatro0
+Horizontal: 90
+Vertical:90
+k
+Runo: 0
+Rdos:0
+Rtres:0
+Rcuatro0
+Horizontal: 90
+Vertical:90
+k
+Runo: 0
+Rdos:0
+Rtres:0
+Rcuatro0
+Horizontal: 90
+Vertical:90
+k
+Runo: 0
+Rdos:0
+Rtres:0
+Rcuatro0
+Horizontal: 90
+Vertical:90
+k
+Runo: 0
+Rdos:0
+Rtres:0
+Rcuatro0
+Horizontal: 90
+Vertical:90
+k
+Runo: 0
+Rdos:0
